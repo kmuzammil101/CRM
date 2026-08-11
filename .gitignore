@@ -1,0 +1,57 @@
+# ─── Dependencies / build output ──────────────────────────────────────────────
+node_modules
+dist
+coverage
+*.tsbuildinfo
+
+# ─── Secrets & credentials (NEVER commit) ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Firebase service-account keys (push notifications)
+*firebase-adminsdk*.json
+*serviceAccount*.json
+projectlink-*.json
+
+# ─── Server / infrastructure config ───────────────────────────────────────────
+# PM2 process definitions, deploy pipelines and DB index scripts describe the
+# live hosts — kept out of the public mirror.
+ecosystem.config.js
+ecosystem.config.*.js
+.github/workflows/deploy-*.yml
+indexes.html
+deploy.sh
+nginx/
+*.conf
+
+# ─── API collections (contain live hosts, tokens & sample payloads) ───────────
+CRM-CANVAS.postman_collection.json
+PPC_API_COLLECTION.json
+*.postman_environment.json
+
+# ─── Runtime artifacts ────────────────────────────────────────────────────────
+uploads/
+!uploads/.gitkeep
+tmp/
+temp/
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+pids
+*.pid
+*.seed
+
+# ─── Editor / OS ──────────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
