@@ -1,4 +1,4 @@
-# CRM Canvas — Backend
+# CRM  Backend
 
 A multi-tenant **sales CRM & billing platform** for a digital-agency group: it takes a paid
 ad lead all the way to settled cash, and then attributes that cash back to the rep, the team
